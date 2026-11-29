@@ -1,0 +1,12 @@
+name: cspc
+channels:
+  - defaults
+dependencies:
+  - numpy
+  - pytest
+  - python=3.11
+  - matplotlib
+  - scipy
+  - pandas
+  - scikit-learn
+prefix: /home/ufaz/miniconda3/envs/cspc
