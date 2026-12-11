@@ -7,6 +7,7 @@ Remaining-useful-life (RUL) prediction for four NASA Li-ion cells (B0005, B0006,
 ## Reproduce
 
 ```bash
+conda env create -n cspc -f environment.yml
 conda activate cspc
 snakemake --cores 1                      # rebuilds results/, figures/ and report/ from data/raw/
 pytest                                   # unit tests
