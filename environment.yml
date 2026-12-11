@@ -4,11 +4,11 @@ channels:
   - bioconda
   - nodefaults
 dependencies:
-  - python=3.11
+  - python=3.11.18
   - snakemake=7.32.4
-  - numpy
-  - pandas
-  - scipy
-  - matplotlib
-  - scikit-learn
-  - pytest
+  - numpy=2.4.6
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - matplotlib=3.11.2
+  - scikit-learn=1.9.1
+  - pytest=9.2.0
