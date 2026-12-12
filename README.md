@@ -248,5 +248,5 @@ There are only four batteries, all tested at one temperature and load, and with 
 
 ## Data and references
 
-- NASA Li-ion battery aging data (Saha and Goebel, 2007; check the exact wording on NASA's repository page). The CSV conversion used here is the Kaggle one.
+- NASA Li-ion battery aging data (Saha and Goebel, 2007). The CSV conversion used here is the Kaggle one: https://www.kaggle.com/datasets/patrickfleith/nasa-battery-dataset/data
 - Related work: Severson et al., "Data-driven prediction of battery cycle life before capacity degradation", Nature Energy, 2019.
